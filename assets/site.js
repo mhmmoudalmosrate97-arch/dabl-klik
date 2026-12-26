@@ -30,3 +30,17 @@
   clr.onclick = () => { cart.clear(); done = false; list.innerHTML = ""; show(); };
   show();
 })();
+
+/* the downloads: the file starts, and a message says who to ask for the trial code */
+(() => {
+  const d = document.getElementById("got"); if (!d) return;
+  const phone = /Android|iPhone|iPad|Mobile/i.test(navigator.userAgent);
+  document.querySelectorAll(".get").forEach(a => a.addEventListener("click", e => {
+    if (phone) e.preventDefault();
+    d.classList.toggle("ph", phone);
+    document.getElementById("got-h").textContent = phone ? `${a.dataset.n} للكمبيوتر` : `${a.dataset.n} قاعد ينزل`;
+    document.getElementById("got-w").href = a.dataset.w; d.showModal();
+  }));
+  document.getElementById("got-x").onclick = () => d.close();
+  d.addEventListener("click", e => { if (e.target === d) d.close(); });
+})();
