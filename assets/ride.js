@@ -27,7 +27,7 @@
    float run=fract(vS*(.7+r*.4)+uT*(.10+r*.10)+r*7.),on=smoothstep(0.,.22,run)*(1.-smoothstep(.5+r*.15,.85+r*.12,run));
    on*=step(h(vI+11.),.36)*uFade; /* a few soft ribbons; all of them join only to build a screen */
    vec4 t=texture2D(uTex,vUv);float x=smoothstep(.86,1.,uP); /* the strips are all in place before the screen shows, so it never looks torn */
-   vec4 o=mix(vec4(col,1.)*on,t,x);gl_FragColor=o;}`;
+   vec4 o=mix(vec4(col,1.)*on*.55*smoothstep(.02,.4,vM),t,x);gl_FragColor=o;}`;
   const mk = (t, s) => { const o = gl.createShader(t); gl.shaderSource(o, s); gl.compileShader(o); if (!gl.getShaderParameter(o, gl.COMPILE_STATUS)) throw Error(gl.getShaderInfoLog(o)); return o; };
   const pr = gl.createProgram(); gl.attachShader(pr, mk(gl.VERTEX_SHADER, VS)); gl.attachShader(pr, mk(gl.FRAGMENT_SHADER, FS)); gl.linkProgram(pr); gl.useProgram(pr);
   const v = []; for (let i = 0; i < N; i++) for (let k = 0; k < S; k++) { const a = k / S, b = (k + 1) / S; v.push(a, 0, i, b, 0, i, a, 1, i, a, 1, i, b, 0, i, b, 1, i); }
