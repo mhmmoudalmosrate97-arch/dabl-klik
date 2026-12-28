@@ -1,0 +1,32 @@
+{
+ "rafoof-local": {
+  "version": "1.5.1",
+  "file": "Rafoof-local-1.5.1.update",
+  "notesAr": [
+   "المنظومة صارت تنبّهك لأي تحديث جديد وتثبّته بضغطة."
+  ],
+  "notesEn": [
+   "The system now tells you about new updates and installs them in one click."
+  ]
+ },
+ "rafoof-international": {
+  "version": "1.5.1",
+  "file": "Rafoof-international-1.5.1.update",
+  "notesAr": [
+   "المنظومة صارت تنبّهك لأي تحديث جديد وتثبّته بضغطة."
+  ],
+  "notesEn": [
+   "The system now tells you about new updates and installs them in one click."
+  ]
+ },
+ "hibr": {
+  "version": "1.2.1",
+  "file": "Hibr-1.2.1.update",
+  "notesAr": [
+   "المنظومة صارت تنبّهك لأي تحديث جديد وتثبّته بضغطة."
+  ],
+  "notesEn": [
+   "The system now tells you about new updates and installs them in one click."
+  ]
+ }
+}
