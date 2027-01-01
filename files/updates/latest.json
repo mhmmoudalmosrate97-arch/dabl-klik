@@ -40,9 +40,12 @@
   ]
  },
  "hibr": {
-  "version": "1.2.3",
-  "file": "Hibr-1.2.3.update",
+  "version": "1.3.0",
+  "file": "Hibr-1.3.0.update",
   "notesAr": [
+   "جديد: حاسبة تكلفة اللافتات في تبويب بروحها. تكتب المواد والأجور والتركيب، وتقترح لك السعر.",
+   "العميل يشوف اسم اللافتة وسعرها بس، وتتحول لأمر شغل بضغطة.",
+   "هامش الربح المقترح يتعدل على كيفك من «أسعار اللافتات».",
    "إصلاح: دمج خزينة في خزينة يحفظ حركات الشركاء وفروق الجرد.",
    "إصلاح: عميل له رصيد عندك ما عادش ينحذف.",
    "إصلاح: ثبات أكثر لما يخدم أكثر من موظف في نفس اللحظة.",
@@ -52,6 +55,9 @@
    "إصلاح: السنة المقفلة ما عادش تتغير."
   ],
   "notesEn": [
+   "New: a sign cost calculator in its own tab. Enter materials, labour and installation, and it suggests a price.",
+   "The customer sees only the sign's name and price, and one click turns it into a work order.",
+   "Set the suggested profit margins your way in Sign prices.",
    "Fix: merging two treasuries keeps partner entries and count differences.",
    "Fix: a customer whose credit you hold can no longer be deleted.",
    "Fix: steadier when several people work at the same moment.",
