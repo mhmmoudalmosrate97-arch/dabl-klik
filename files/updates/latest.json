@@ -1,32 +1,46 @@
 {
  "rafoof-local": {
-  "version": "1.5.1",
-  "file": "Rafoof-local-1.5.1.update",
+  "version": "1.5.2",
+  "file": "Rafoof-local-1.5.2.update",
   "notesAr": [
-   "المنظومة صارت تنبّهك لأي تحديث جديد وتثبّته بضغطة."
+   "إصلاح: السنة المقفلة ما عادش تتغير أرصدتها الافتتاحية.",
+   "إصلاح: الدفاتر تقعد متوازنة لما الزبون يدفع لشريك بدالك.",
+   "توزيع أرصدة أول المدة يحسب الشريك الموقوف صح."
   ],
   "notesEn": [
-   "The system now tells you about new updates and installs them in one click."
+   "Fix: opening balances of a closed year can no longer change.",
+   "Fix: the books stay balanced when a customer pays a partner for you.",
+   "Spreading the opening balances now handles a stopped partner correctly."
   ]
  },
  "rafoof-international": {
-  "version": "1.5.1",
-  "file": "Rafoof-international-1.5.1.update",
+  "version": "1.5.2",
+  "file": "Rafoof-international-1.5.2.update",
   "notesAr": [
-   "المنظومة صارت تنبّهك لأي تحديث جديد وتثبّته بضغطة."
+   "إصلاح: السنة المقفلة ما عادش تتغير أرصدتها الافتتاحية.",
+   "إصلاح: الدفاتر تقعد متوازنة لما الزبون يدفع لشريك بدالك.",
+   "توزيع أرصدة أول المدة يحسب الشريك الموقوف صح."
   ],
   "notesEn": [
-   "The system now tells you about new updates and installs them in one click."
+   "Fix: opening balances of a closed year can no longer change.",
+   "Fix: the books stay balanced when a customer pays a partner for you.",
+   "Spreading the opening balances now handles a stopped partner correctly."
   ]
  },
  "hibr": {
-  "version": "1.2.1",
-  "file": "Hibr-1.2.1.update",
+  "version": "1.2.2",
+  "file": "Hibr-1.2.2.update",
   "notesAr": [
-   "المنظومة صارت تنبّهك لأي تحديث جديد وتثبّته بضغطة."
+   "المصروفات صارت نوعين: تصنيعية وعامة، وتقدر تربط المصروف بأمر شغل.",
+   "إصلاح: البند المضاف في الطلب وعرض السعر يحفظ مقاسه وسعره.",
+   "إصلاح: تكلفة الورشة تنخصم من الربح حتى لو على الأمر فاتورة.",
+   "إصلاح: السنة المقفلة ما عادش تتغير."
   ],
   "notesEn": [
-   "The system now tells you about new updates and installs them in one click."
+   "Expenses now come in two kinds, manufacturing and general, and can be linked to a work order.",
+   "Fix: a line added to an order or quote keeps its size and price.",
+   "Fix: workshop cost is taken from the profit even when the order has an invoice.",
+   "Fix: a closed year can no longer change."
   ]
  }
 }
